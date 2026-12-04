@@ -1,0 +1,8 @@
+- gallery-coastal.jpg: Photo by ali_kizildag on Pixabay (https://pixabay.com/photos/cliffs-rocks-sea-coast-sunset-7579330/)
+- gallery-street.jpg: Photo by dimitrisvetsikas1969 on Pixabay (https://pixabay.com/photos/ulica-florianska-street-empty-4496855/)
+- gallery-rain.jpg: Photo by markusspiske on Pixabay (https://pixabay.com/photos/rain-stoppers-water-window-pane-1461288/)
+- gallery-stairs.jpg: Photo by JayHugh on Pixabay (https://pixabay.com/photos/stairs-house-black-and-white-1715618/)
+- gallery-books.jpg: Photo by World-fly on Pixabay (https://pixabay.com/photos/notepad-sketch-pad-sketchbook-empty-1558811/)
+- gallery-clay.jpg: Photo by Pexels on Pixabay (https://pixabay.com/photos/art-pottery-clay-craft-hands-man-1837073/)
+- gallery-ridge.jpg: Photo by LUM3N on Pixabay (https://pixabay.com/photos/christmas-background-fog-forest-1535201/)
+- gallery-field.jpg: Photo by jonathansautter on Pixabay (https://pixabay.com/photos/meadow-sunset-nature-blade-of-grass-811339/)

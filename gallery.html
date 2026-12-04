@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery — Jeon and Friends</title>
+  <meta name="description" content="Our group gallery: the three members and eleven captioned photographs — places, studio work and small details — each with a full-size view.">
+  <meta name="theme-color" content="#F7F3EC">
+  <meta property="og:title" content="Gallery — Jeon and Friends">
+  <meta property="og:description" content="Eleven photographs, each with a caption.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/member-rose.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231C1B19'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='14' fill='%23F7F3EC' text-anchor='middle'%3EJ%3C/text%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="wrap nav">
+      <a class="brand" href="index.html" aria-label="Jeon and Friends — home">
+        <span class="brand__mark" aria-hidden="true">J</span>
+        <span class="brand__text">
+          <span class="brand__name">Jeon and Friends</span>
+          <span class="brand__role">Grade 12 GAS · Matacon NHS</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" data-nav data-open="false" aria-label="Main">
+        <ul class="nav__list" id="site-nav-list">
+          <li><a class="nav__link" href="index.html">Home</a></li>
+          <li><a class="nav__link" href="about.html">About</a></li>
+          <li><a class="nav__link" href="members.html">Members</a></li>
+          <li><a class="nav__link" href="gallery.html" aria-current="page">Gallery</a></li>
+          <li><a class="nav__link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav__actions">
+          <a class="btn btn--primary nav__cta" href="contact.html">Contact us</a>
+          <button class="nav__toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav-list">
+            <span class="nav__toggle-bars" aria-hidden="true"><span></span><span></span></span>
+            <span data-nav-toggle-label>Menu</span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap page-head__grid">
+        <div>
+          <p class="eyebrow">Gallery — page 04</p>
+          <h1>Eleven <em>frames</em>, with the note behind each one.</h1>
+        </div>
+        <div class="page-head__note">
+          <strong>Eleven photographs</strong>
+          Three portraits of the group, plus places, studio work and small details — most of it
+          photographed close to home. Select any frame to see it full size.
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0" aria-labelledby="gallery-title">
+      <div class="wrap">
+        <h2 class="sr-only" id="gallery-title">Photograph gallery</h2>
+
+        <div class="filters" role="group" aria-label="Filter photographs by subject">
+          <span class="filters__label">Filter</span>
+          <button class="filter" type="button" data-filter="all" aria-pressed="true">
+            All<span class="filter__count">11</span>
+          </button>
+          <button class="filter" type="button" data-filter="members" aria-pressed="false">
+            Members<span class="filter__count">3</span>
+          </button>
+          <button class="filter" type="button" data-filter="places" aria-pressed="false">
+            Places<span class="filter__count">3</span>
+          </button>
+          <button class="filter" type="button" data-filter="studio" aria-pressed="false">
+            Studio<span class="filter__count">3</span>
+          </button>
+          <button class="filter" type="button" data-filter="details" aria-pressed="false">
+            Details<span class="filter__count">2</span>
+          </button>
+        </div>
+
+        <div class="gallery-grid" data-gallery>
+          <figure class="tile reveal" data-category="members" id="mark-portrait">
+            <button class="tile__btn" type="button"
+                    data-lightbox-open
+                    data-src="images/member-mark.jpg"
+                    data-title="Mark Jeon Trinidad"
+                    data-meta="Members · 2026"
+                    aria-label="Open the portrait of Mark Jeon Trinidad in the full-size viewer">
+              <img src="images/member-mark.jpg" width="720" height="720" decoding="async"
+                   alt="Mark Jeon Trinidad outdoors in a black cap and black shirt">
+              <span class="tile__overlay" aria-hidden="true">
+                <span class="tile__view">View<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg></span>
+              </span>
+            </button>
+            <figcaption>
+              <span class="tile__title">Mark, in the garden</span>
+              <span class="tile__meta">Members · 2026</span>
+            </figcaption>
+          </figure>
+
+          <figure class="tile reveal" data-category="members" id="rose-portrait">
+            <button class="tile__btn" type="button"
+                    data-lightbox-open
+                    data-src="images/member-rose.jpg"
+                    data-title="Rose Ann Locquiao"
+                    data-meta="Members · 2026"
+                    aria-label="Open the portrait of Rose Ann Locquiao in the full-size viewer">
+              <img src="images/member-rose.jpg" width="900" height="900" loading="lazy" decoding="async"
+                   alt="Rose Ann Locquiao in a black cap, photographed indoors">
+              <span class="tile__overlay" aria-hidden="true">
+                <span class="tile__view">View<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg></span>
+              </span>
+            </button>
+            <figcaption>
+              <span class="tile__title">Rose Ann Locquiao, self-portrait</span>
+              <span class="tile__meta">Members · 2026</span>
+            </figcaption>
+          </figure>
+
+          <figure class="tile reveal" data-category="members" id="carlo-portrait">
+            <button class="tile__btn" type="button"
+                    data-lightbox-open
+                    data-src="images/member-carlo.jpg"
+                    data-title="Carlo E. Bibar"
+                    data-meta="Members · 2026"
+                    aria-label="Open the portrait of Carlo E. Bibar in the full-size viewer">
+              <img src="images/member-carlo.jpg" width="900" height="900" loading="lazy" decoding="async"
+                   alt="Carlo E. Bibar standing on a beach with the sea behind him">
+              <span class="tile__overlay" aria-hidden="true">
+                <span class="tile__view">View<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg></span>
+              </span>
+            </button>
+            <figcaption>
+              <span class="tile__title">Carlo, on the coast</span>
+              <span class="tile__meta">Members · 2026</span>
+            </figcaption>
+          </figure>
+          <figure class="tile reveal" data-category="places" id="coastal-study">
+            <button class="tile__btn" type="button"
+                    data-lightbox-open
+                    data-src="images/gallery-coastal.jpg"
+                    data-title="Coastal Study, No. 4"
+                    data-meta="Places · 2025 · 35mm"
+                    aria-label="Open Coastal Study, No. 4 in the full-size viewer">
+              <img src="images/gallery-coastal.jpg" width="1280" height="853" decoding="async"
+                   alt="Rocky coastline at golden hour with the sea meeting pale stone in layers">
+              <span class="tile__overlay" aria-hidden="true">
+                <span class="tile__index num">01</span>
+                <span class="tile__view">View<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg></span>
+              </span>
+            </button>
+            <figcaption>
+              <span class="tile__title">Coastal Study, No. 4</span>
+              <span class="tile__meta">Places · 2025</span>
+            </figcaption>
+          </figure>
+
+          <figure class="tile reveal" data-category="places" id="calle-real">
+            <button class="tile__btn" type="button"
+                    data-lightbox-open
+                    data-src="images/gallery-street.jpg"
+                    data-title="Morning on Calle Real"
+                    data-meta="Places · 2025 · Digital"
+                    aria-label="Open Morning on Calle Real in the full-size viewer">
+              <img src="images/gallery-street.jpg" width="1280" height="827" decoding="async"
+                   alt="A quiet old-town street in early light, with cafe chairs stacked outside a doorway">
+              <span class="tile__overlay" aria-hidden="true">
+                <span class="tile__index num">02</span>
+                <span class="tile__view">View<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg></span>
+              </span>
+            </button>
+            <figcaption>
+              <span class="tile__title">Morning on Calle Real</span>
+              <span class="tile__meta">Places · 2025</span>
+            </figcaption>
+          </figure>
+
+          <figure class="tile reveal" data-category="studio" id="desk-412">
+            <button class="tile__btn" type="button"
+                    data-lightbox-open
+                    data-src="images/studio-desk.jpg"
+                    data-title="Desk, 4:12 PM"
+                    data-meta="Studio · 2026 · Digital"
+                    aria-label="Open Desk, 4:12 PM in the full-size viewer">
+              <img src="images/studio-desk.jpg" width="1176" height="786" decoding="async"
+                   alt="Overhead view of a desk with an open sketchbook, a ceramic cup and a rust-red fabric swatch">
+              <span class="tile__overlay" aria-hidden="true">
+                <span class="tile__index num">03</span>
+                <span class="tile__view">View<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg></span>
+              </span>
+            </button>
+            <figcaption>
+              <span class="tile__title">Desk, 4:12 PM</span>
+              <span class="tile__meta">Studio · 2026</span>
+            </figcaption>
+          </figure>
+
+          <figure class="tile reveal" data-category="studio" id="clay-and-hands">
+            <button class="tile__btn" type="button"
+                    data-lightbox-open
+                    data-src="images/gallery-clay.jpg"
+                    data-title="Clay &amp; Hands"
+                    data-meta="Studio · 2024 · Digital"
+                    aria-label="Open Clay and Hands in the full-size viewer">
+              <img src="images/gallery-clay.jpg" width="1280" height="853" decoding="async"
+                   alt="A potter's hands shaping a clay vessel on a turning wheel">
+              <span class="tile__overlay" aria-hidden="true">
+                <span class="tile__index num">04</span>
+                <span class="tile__view">View<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg></span>
+              </span>
+            </button>
+            <figcaption>
+              <span class="tile__title">Clay &amp; Hands</span>
+              <span class="tile__meta">Studio · 2024</span>
+            </figcaption>
+          </figure>
+
+          <figure class="tile reveal" data-category="details" id="rain-on-glass">
+            <button class="tile__btn" type="button"
+                    data-lightbox-open
+                    data-src="images/gallery-rain.jpg"
+                    data-title="Rain on Glass"
+                    data-meta="Details · 2025 · 35mm"
+                    aria-label="Open Rain on Glass in the full-size viewer">
+              <img src="images/gallery-rain.jpg" width="1280" height="853" decoding="async"
+                   alt="Raindrops beading on a window pane with a blurred street beyond">
+              <span class="tile__overlay" aria-hidden="true">
+                <span class="tile__index num">05</span>
+                <span class="tile__view">View<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg></span>
+              </span>
+            </button>
+            <figcaption>
+              <span class="tile__title">Rain on Glass</span>
+              <span class="tile__meta">Details · 2025</span>
+            </figcaption>
+          </figure>
+
+          <figure class="tile reveal" data-category="details" id="quiet-stair">
+            <button class="tile__btn" type="button"
+                    data-lightbox-open
+                    data-src="images/gallery-stairs.jpg"
+                    data-title="Quiet Stair, Afternoon"
+                    data-meta="Details · 2024 · Digital"
+                    aria-label="Open Quiet Stair, Afternoon in the full-size viewer">
+              <img src="images/gallery-stairs.jpg" width="1280" height="853" decoding="async"
+                   alt="Sunlight falling across a bare concrete staircase, dividing it into triangles of light and shadow">
+              <span class="tile__overlay" aria-hidden="true">
+                <span class="tile__index num">06</span>
+                <span class="tile__view">View<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg></span>
+              </span>
+            </button>
+            <figcaption>
+              <span class="tile__title">Quiet Stair, Afternoon</span>
+              <span class="tile__meta">Details · 2024</span>
+            </figcaption>
+          </figure>
+
+          <figure class="tile reveal" data-category="places" id="ridge-before-rain">
+            <button class="tile__btn" type="button"
+                    data-lightbox-open
+                    data-src="images/gallery-ridge.jpg"
+                    data-title="Ridge Before Rain"
+                    data-meta="Places · 2024 · 35mm"
+                    aria-label="Open Ridge Before Rain in the full-size viewer">
+              <img src="images/gallery-ridge.jpg" width="1280" height="853" decoding="async"
+                   alt="Mountain ridges fading into layered fog in the hour before a storm">
+              <span class="tile__overlay" aria-hidden="true">
+                <span class="tile__index num">07</span>
+                <span class="tile__view">View<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg></span>
+              </span>
+            </button>
+            <figcaption>
+              <span class="tile__title">Ridge Before Rain</span>
+              <span class="tile__meta">Places · 2024</span>
+            </figcaption>
+          </figure>
+
+          <figure class="tile reveal" data-category="studio" id="sketchbook-21">
+            <button class="tile__btn" type="button"
+                    data-lightbox-open
+                    data-src="images/gallery-books.jpg"
+                    data-title="Sketchbook Spread 21"
+                    data-meta="Studio · 2026 · Digital"
+                    aria-label="Open Sketchbook Spread 21 in the full-size viewer">
+              <img src="images/gallery-books.jpg" width="1280" height="851" decoding="async"
+                   alt="An open sketchbook on a wooden table showing pencil thumbnails and notes">
+              <span class="tile__overlay" aria-hidden="true">
+                <span class="tile__index num">08</span>
+                <span class="tile__view">View<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg></span>
+              </span>
+            </button>
+            <figcaption>
+              <span class="tile__title">Sketchbook Spread 21</span>
+              <span class="tile__meta">Studio · 2026</span>
+            </figcaption>
+          </figure>
+
+          <div class="gallery-empty" data-gallery-empty hidden>
+            <h3>Nothing in this set yet</h3>
+            <p>Try another subject, or <button class="text-link" type="button" data-filter-reset>show all eleven photographs</button>.</p>
+          </div>
+        </div>
+
+        <div class="gallery-note">
+          <span>Showing <span class="num" data-gallery-count>11</span> of 11 photographs</span>
+          <span>Three portraits of us, plus work from our own folders</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--ink" aria-labelledby="gallery-cta-title">
+      <div class="wrap cta-band">
+        <div class="reveal">
+          <p class="eyebrow" style="color:#E4B9A9">The people behind the frames</p>
+          <h2 id="gallery-cta-title">Every picture here has a <em>person</em> behind it.</h2>
+          <p>Three of them, to be exact. Read the profiles to find out who took what — and which of us insisted the portrait stayed in.</p>
+        </div>
+        <div class="cta-band__actions reveal">
+          <a class="btn btn--light" href="members.html">
+            Meet the members
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+          </a>
+          <a class="cta-band__mail" href="mailto:jeonandfriends@gmail.com">jeonandfriends@gmail.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="brand" href="index.html">
+            <span class="brand__mark" aria-hidden="true">J</span>
+            <span class="brand__text"><span class="brand__name">Jeon and Friends</span></span>
+          </a>
+          <p class="footer__blurb">
+            A group portfolio by three Grade 12 GAS students at Matacon National High
+            School — Mark Jeon Trinidad, Rose Ann Locquiao and Carlo E. Bibar — made for the
+            Empowerment Technology activity.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="footer__heading">Explore</h2>
+          <ul class="footer__list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="members.html">Members</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer__heading">Elsewhere</h2>
+          <ul class="footer__list">
+            <li><a href="mailto:jeonandfriends@gmail.com">jeonandfriends@gmail.com</a></li>
+            <li><a href="https://www.facebook.com/rose.ann.p.locquiao" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://www.instagram.com/its_jeon24" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.tiktok.com/@shiro.2t" target="_blank" rel="noopener">TikTok</a></li>
+            <li><a href="contact.html">Say hello</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© <span data-year>2026</span> Jeon and Friends — a group portfolio</span>
+        <span>Hand-built with HTML, CSS &amp; JavaScript</span>
+        <a href="#main">
+          Back to top
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== Lightbox ===== -->
+  <div class="lightbox" data-lightbox data-open="false" role="dialog" aria-modal="true" aria-label="Photograph viewer">
+    <div class="lightbox__bar">
+      <span class="lightbox__count" data-lightbox-count>01 / 11</span>
+      <button class="lightbox__close" type="button" data-lightbox-close>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        <span>Close</span>
+      </button>
+    </div>
+    <div class="lightbox__stage">
+      <figure class="lightbox__figure">
+        <img class="lightbox__img" data-lightbox-img src="" alt="">
+        <figcaption class="lightbox__caption">
+          <div class="lightbox__title" data-lightbox-title></div>
+          <div class="lightbox__meta" data-lightbox-meta></div>
+        </figcaption>
+      </figure>
+    </div>
+    <div class="lightbox__foot">
+      <span class="lightbox__count">Use ← → to browse</span>
+      <div class="lightbox__navs">
+        <button class="lightbox__nav" type="button" data-lightbox-prev aria-label="Previous photograph">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m15 18-6-6 6-6"/></svg>
+          <span>Prev</span>
+        </button>
+        <button class="lightbox__nav" type="button" data-lightbox-next aria-label="Next photograph">
+          <span>Next</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

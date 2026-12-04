@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Jeon and Friends</title>
+  <meta name="description" content="Contact our group — Mark Jeon Trinidad, Rose Ann Locquiao and Carlo E. Bibar. Email, social links, and a contact form with JavaScript validation.">
+  <meta name="theme-color" content="#F7F3EC">
+  <meta property="og:title" content="Contact — Jeon and Friends">
+  <meta property="og:description" content="Send the group a message, or find us on social.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/member-carlo.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231C1B19'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='14' fill='%23F7F3EC' text-anchor='middle'%3EJ%3C/text%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="wrap nav">
+      <a class="brand" href="index.html" aria-label="Jeon and Friends — home">
+        <span class="brand__mark" aria-hidden="true">J</span>
+        <span class="brand__text">
+          <span class="brand__name">Jeon and Friends</span>
+          <span class="brand__role">Grade 12 GAS · Matacon NHS</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" data-nav data-open="false" aria-label="Main">
+        <ul class="nav__list" id="site-nav-list">
+          <li><a class="nav__link" href="index.html">Home</a></li>
+          <li><a class="nav__link" href="about.html">About</a></li>
+          <li><a class="nav__link" href="members.html">Members</a></li>
+          <li><a class="nav__link" href="gallery.html">Gallery</a></li>
+          <li><a class="nav__link" href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+        <div class="nav__actions">
+          <a class="btn btn--primary nav__cta" href="contact.html">Contact us</a>
+          <button class="nav__toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav-list">
+            <span class="nav__toggle-bars" aria-hidden="true"><span></span><span></span></span>
+            <span data-nav-toggle-label>Menu</span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap page-head__grid">
+        <div>
+          <p class="eyebrow">Contact — page 05</p>
+          <h1>Say hello to the <em>group</em>.</h1>
+        </div>
+        <div class="page-head__note">
+          <strong>Response time</strong>
+          Usually within two school days — someone in the group checks the inbox. If it is about
+          a deadline, say so in the subject line and we will answer sooner.
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0" aria-labelledby="contact-title">
+      <div class="wrap contact-grid">
+        <div class="contact-info">
+          <h2 id="contact-title">Or reach us directly</h2>
+          <p class="body-text">
+            Email reaches all three of us at once, which is usually what you want for a group
+            project. If we have met before, a message on social is fine too.
+          </p>
+
+          <dl class="contact-list">
+            <div class="contact-item">
+              <dt class="contact-item__label">Email</dt>
+              <!-- EDIT: the group email address (also update the footer and the mailto links on every page) -->
+              <dd class="contact-item__value"><a href="mailto:jeonandfriends@gmail.com">jeonandfriends@gmail.com</a></dd>
+            </div>
+            <div class="contact-item">
+              <dt class="contact-item__label">Class</dt>
+              <dd class="contact-item__value">Grade 12 — GAS · Matacon National High School</dd>
+            </div>
+            <div class="contact-item">
+              <dt class="contact-item__label">Best time</dt>
+              <dd class="contact-item__value">Weekdays, after class</dd>
+            </div>
+            <div class="contact-item">
+              <dt class="contact-item__label">Elsewhere</dt>
+              <dd>
+                <div class="socials">
+                  <!-- EDIT: point these at the group's real profiles, or delete the ones you do not use -->
+                  <a class="social" href="https://www.instagram.com/its_jeon24" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                    Instagram
+                  </a>
+                  <a class="social" href="https://www.facebook.com/rose.ann.p.locquiao" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                    Facebook
+                  </a>
+                  <a class="social" href="https://www.tiktok.com/@shiro.2t" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+                    TikTok
+                  </a>
+                </div>
+              </dd>
+            </div>
+          </dl>
+
+          <div class="availability">
+            <strong>What we can help with</strong>
+            <p>School projects and outputs · Simple web pages · Photos for class activities</p>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h2>Send the group a message</h2>
+          <p class="form-card__intro">
+            Tell us who you are and what you need. The form checks your details before it
+            hands the message to your email app — nothing sends itself.
+          </p>
+
+          <form class="form" data-contact-form novalidate>
+            <div class="form__summary" data-form-summary hidden tabindex="-1">
+              <span data-form-summary-text>Please check the highlighted fields.</span>
+              <ul data-form-summary-list></ul>
+            </div>
+
+            <div class="form__row">
+              <div class="field">
+                <label class="field__label" for="name">Full name</label>
+                <input class="field__control" id="name" name="name" type="text"
+                       autocomplete="name" placeholder="Maria Santos"
+                       aria-describedby="name-error">
+                <p class="field__error" id="name-error" data-error-for="name" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label class="field__label" for="email">Email address</label>
+                <input class="field__control" id="email" name="email" type="email"
+                       autocomplete="email" inputmode="email" placeholder="you@example.com"
+                       aria-describedby="email-error">
+                <p class="field__error" id="email-error" data-error-for="email" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="subject">Subject</label>
+              <input class="field__control" id="subject" name="subject" type="text"
+                     placeholder="A question about the portfolio, a school project, or hello"
+                     aria-describedby="subject-error">
+              <p class="field__error" id="subject-error" data-error-for="subject" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="message">Message</label>
+              <textarea class="field__control" id="message" name="message" rows="6"
+                        placeholder="A few sentences about what you need and when — or just say hello to the three of us."
+                        aria-describedby="message-error message-hint"></textarea>
+              <p class="field__hint" id="message-hint">At least 20 characters. <span class="num" data-message-count>0</span>/1200</p>
+              <p class="field__error" id="message-error" data-error-for="message" aria-live="polite"></p>
+            </div>
+
+            <div class="form__actions">
+              <button class="btn btn--primary" type="submit" data-submit>
+                Send message
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </button>
+              <span class="form__status" data-form-status>Opens your email app with the message ready to send.</span>
+            </div>
+          </form>
+
+          <div class="form-success" data-form-success hidden tabindex="-1">
+            <span class="form-success__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>
+            </span>
+            <h3>Almost there, <span data-success-name>friend</span>.</h3>
+            <p>
+              Your message passed every check. One last step: open it in your email app, give it
+              a read, and press send — nothing is sent from this page on its own.
+            </p>
+            <div class="form-success__actions">
+              <!-- EDIT: keep this in sync with the email address above -->
+              <a class="btn btn--primary" data-success-mail href="mailto:jeonandfriends@gmail.com">
+                Open in email app
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+              </a>
+              <button class="btn" type="button" data-success-reset>Write another message</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tint" aria-labelledby="contact-faq-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Before you write</p>
+            <h2 class="section-title" id="contact-faq-title" style="margin-top:.75rem">Three things that help us answer well.</h2>
+          </div>
+        </div>
+        <div class="interest-grid">
+          <article class="interest reveal">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg>
+            <h3>Give us a date</h3>
+            <p>Even a rough one. We are students first, so a deadline tells us honestly whether we can take something on.</p>
+          </article>
+          <article class="interest reveal">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            <h3>Say what you need</h3>
+            <p>A link, a draft, three photos from your phone — anything real is more useful to us than a long description.</p>
+          </article>
+          <article class="interest reveal">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            <h3>Expect an honest reply</h3>
+            <p>We answer within two school days, and we will say plainly if something is outside what three students can do.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="brand" href="index.html">
+            <span class="brand__mark" aria-hidden="true">J</span>
+            <span class="brand__text"><span class="brand__name">Jeon and Friends</span></span>
+          </a>
+          <p class="footer__blurb">
+            A group portfolio by three Grade 12 GAS students at Matacon National High
+            School — Mark Jeon Trinidad, Rose Ann Locquiao and Carlo E. Bibar — made for the
+            Empowerment Technology activity.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="footer__heading">Explore</h2>
+          <ul class="footer__list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="members.html">Members</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer__heading">Elsewhere</h2>
+          <ul class="footer__list">
+            <li><a href="mailto:jeonandfriends@gmail.com">jeonandfriends@gmail.com</a></li>
+            <li><a href="https://www.facebook.com/rose.ann.p.locquiao" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://www.instagram.com/its_jeon24" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.tiktok.com/@shiro.2t" target="_blank" rel="noopener">TikTok</a></li>
+            <li><a href="contact.html">Say hello</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© <span data-year>2026</span> Jeon and Friends — a group portfolio</span>
+        <span>Hand-built with HTML, CSS &amp; JavaScript</span>
+        <a href="#main">
+          Back to top
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

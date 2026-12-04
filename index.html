@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jeon and Friends — Group Portfolio</title>
+  <meta name="description" content="Group portfolio of three Grade 12 GAS students at Matacon National High School — Mark Jeon Trinidad, Rose Ann Locquiao and Carlo E. Bibar — built for the Empowerment Technology website activity.">
+  <meta name="theme-color" content="#F7F3EC">
+  <meta property="og:title" content="Jeon and Friends, One Journey — Group Portfolio">
+  <meta property="og:description" content="Three Grade 12 GAS students at Matacon National High School sharing their personalities, interests, skills and aspirations.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/member-rose.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231C1B19'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='14' fill='%23F7F3EC' text-anchor='middle'%3EJ%3C/text%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== Header (same on every page, only aria-current changes) ===== -->
+  <header class="site-header" data-header>
+    <div class="wrap nav">
+      <!-- EDIT: group name and tagline -->
+      <a class="brand" href="index.html" aria-label="Jeon and Friends — home">
+        <span class="brand__mark" aria-hidden="true">J</span>
+        <span class="brand__text">
+          <span class="brand__name">Jeon and Friends</span>
+          <span class="brand__role">Grade 12 GAS · Matacon NHS</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" data-nav data-open="false" aria-label="Main">
+        <ul class="nav__list" id="site-nav-list">
+          <li><a class="nav__link" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="nav__link" href="about.html">About</a></li>
+          <li><a class="nav__link" href="members.html">Members</a></li>
+          <li><a class="nav__link" href="gallery.html">Gallery</a></li>
+          <li><a class="nav__link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav__actions">
+          <a class="btn btn--primary nav__cta" href="contact.html">Contact us</a>
+          <button class="nav__toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav-list">
+            <span class="nav__toggle-bars" aria-hidden="true"><span></span><span></span></span>
+            <span data-nav-toggle-label>Menu</span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== Hero ===== -->
+    <section class="hero hero--group">
+      <div class="wrap">
+        <div class="hero__intro">
+          <p class="eyebrow">Jeon and Friends — Grade 12 GAS, Matacon NHS</p>
+          <h1 class="hero__title">Three friends,<br>one <em>journey</em>.</h1>
+          <p class="hero__promise">
+            Welcome to the group portfolio of Jeon and Friends — three Grade 12 students in the
+            General Academic Strand at Matacon National High School, showcasing our
+            personalities, interests, skills, and aspirations as we continue our journey of
+            learning and growth.
+          </p>
+          <p class="hero__text">
+            We share a classroom and very little else. Between us: technology and code, art and
+            photography, sport and the outdoors. This site holds all three — written by each of
+            us, and built by hand with HTML, CSS and JavaScript.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="members.html">
+              Meet the group
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a class="btn" href="contact.html">Contact us</a>
+          </div>
+          <p class="hero__facts">
+            <span>Grade 12 — GAS</span>
+            <span>Matacon National High School</span>
+            <span>Three members</span>
+            <span>Built with HTML, CSS &amp; JavaScript</span>
+          </p>
+        </div>
+
+        <!-- EDIT: replace each image with the member's own photo, keeping the 3:4 crop -->
+        <ul class="trio" role="list">
+          <li class="trio__item">
+            <a class="trio__link" href="members.html#mark">
+              <span class="trio__frame">
+                <img src="images/member-mark.jpg" width="720" height="720" fetchpriority="high" decoding="async"
+                     alt="Mark Jeon Trinidad outdoors in a black cap and black shirt">
+              </span>
+              <span class="trio__body">
+                <span class="trio__index num">01</span>
+                <span class="trio__name">Mark Jeon</span>
+                <span class="trio__role">Technology · Gaming</span>
+              </span>
+            </a>
+          </li>
+          <li class="trio__item">
+            <a class="trio__link" href="members.html#rose-ann">
+              <span class="trio__frame">
+                <img src="images/member-rose.jpg" width="900" height="900" decoding="async"
+                     alt="Rose Ann Locquiao in a black cap, taking a selfie indoors">
+              </span>
+              <span class="trio__body">
+                <span class="trio__index num">02</span>
+                <span class="trio__name">Rose Ann Locquiao</span>
+                <span class="trio__role">Arts · Photography</span>
+              </span>
+            </a>
+          </li>
+          <li class="trio__item">
+            <a class="trio__link" href="members.html#carlo">
+              <span class="trio__frame">
+                <img src="images/member-carlo.jpg" width="900" height="900" decoding="async"
+                     alt="Carlo E. Bibar standing on a beach with a headland behind him">
+              </span>
+              <span class="trio__body">
+                <span class="trio__index num">03</span>
+                <span class="trio__name">Carlo</span>
+                <span class="trio__role">Sports · Travel</span>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Ticker ===== -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <div class="ticker__group">
+          <span class="ticker__item">Technology</span>
+          <span class="ticker__item">Gaming</span>
+          <span class="ticker__item">Web development</span>
+          <span class="ticker__item">Photography</span>
+          <span class="ticker__item">Arts &amp; creativity</span>
+          <span class="ticker__item">Fashion</span>
+          <span class="ticker__item">Sport</span>
+          <span class="ticker__item">Travel</span>
+          <span class="ticker__item">Music</span>
+          <span class="ticker__item">Film</span>
+        </div>
+        <div class="ticker__group">
+          <span class="ticker__item">Technology</span>
+          <span class="ticker__item">Gaming</span>
+          <span class="ticker__item">Web development</span>
+          <span class="ticker__item">Photography</span>
+          <span class="ticker__item">Arts &amp; creativity</span>
+          <span class="ticker__item">Fashion</span>
+          <span class="ticker__item">Sport</span>
+          <span class="ticker__item">Travel</span>
+          <span class="ticker__item">Music</span>
+          <span class="ticker__item">Film</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== About our group (teaser) ===== -->
+    <section class="section" aria-labelledby="intro-title">
+      <div class="wrap intro__grid">
+        <div class="intro__aside reveal">
+          <p class="eyebrow">About our group</p>
+          <h2 id="intro-title">Different people, one shared page.</h2>
+          <a class="link-arrow" href="about.html" style="margin-top:1.5rem">
+            Read our full story
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+        <div class="intro__prose reveal">
+          <p>
+            We are three Grade 12 GAS students at Matacon National High School, in the same
+            class, asked to build a website as a group. We could have made three separate ones.
+            We made a single site instead, because the interesting part of a group is the
+            difference between its members.
+          </p>
+          <p>
+            Mark spends his time in front of a screen and is teaching himself to build for it.
+            Rose Ann Locquiao works in images and keeps taking pictures until the frame is right. Carlo is
+            usually outside — on a court, on a road, somewhere he has not been before. Three sets
+            of interests, one deadline, and a site that had to hold all of them.
+          </p>
+          <p class="signature">
+            Mark, Rose Ann Locquiao &amp; Carlo
+            <small>Grade 12 GAS · Matacon NHS</small>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Member cards ===== -->
+    <section class="section section--tint" aria-labelledby="team-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Meet the group</p>
+            <h2 class="section-title" id="team-title" style="margin-top:.75rem">Three profiles, written by each of us.</h2>
+          </div>
+          <p class="section-head__aside">
+            Click through to read a longer introduction, hobbies and goals for any of the three.
+          </p>
+        </div>
+
+        <div class="team">
+          <article class="member-card reveal" id="card-mark">
+            <a class="member-card__media" href="members.html#mark" tabindex="-1" aria-hidden="true">
+              <img src="images/member-mark.jpg" width="720" height="720" loading="lazy" decoding="async"
+                   alt="">
+            </a>
+            <div class="member-card__body">
+              <span class="member-card__index num">01</span>
+              <h3 class="member-card__name">Mark Jeon Trinidad</h3>
+              <p class="member-card__tags">Technology · Gaming · Web development</p>
+              <p class="member-card__text">
+                Mark is drawn to anything with a screen and a system behind it. He plays online
+                games, keeps up with new technology, and is teaching himself web development.
+              </p>
+              <a class="link-arrow" href="members.html#mark">
+                View Mark's profile
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="member-card reveal" id="card-rose-ann">
+            <a class="member-card__media" href="members.html#rose-ann" tabindex="-1" aria-hidden="true">
+              <img src="images/member-rose.jpg" width="900" height="900" loading="lazy" decoding="async"
+                   alt="">
+            </a>
+            <div class="member-card__body">
+              <span class="member-card__index num">02</span>
+              <h3 class="member-card__name">Rose Ann Locquiao</h3>
+              <p class="member-card__tags">Arts &amp; creativity · Fashion · Photography</p>
+              <p class="member-card__text">
+                Rose Ann Locquiao sees colour and framing everywhere. She takes photographs, follows
+                fashion, and gravitates to anything that lets her make something with her hands.
+              </p>
+              <a class="link-arrow" href="members.html#rose-ann">
+                View Rose Ann Locquiao's profile
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="member-card reveal" id="card-carlo">
+            <a class="member-card__media" href="members.html#carlo" tabindex="-1" aria-hidden="true">
+              <img src="images/member-carlo.jpg" width="900" height="900" loading="lazy" decoding="async"
+                   alt="">
+            </a>
+            <div class="member-card__body">
+              <span class="member-card__index num">03</span>
+              <h3 class="member-card__name">Carlo E. Bibar</h3>
+              <p class="member-card__tags">Sports · Technology · Entertainment</p>
+              <p class="member-card__text">
+                Carlo is happiest when he is moving — on a court, on the road, somewhere new.
+                Sport and travel are how he resets; technology and entertainment are how he unwinds.
+              </p>
+              <a class="link-arrow" href="members.html#carlo">
+                View Carlo's profile
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Pull quote ===== -->
+    <section class="quote" aria-label="Group note">
+      <div class="wrap">
+        <figure class="quote__inner reveal">
+          <span class="quote__mark" aria-hidden="true">“</span>
+          <blockquote>
+            Three different people, one shared deadline, and a website we can finally point at
+            and say: we made that.
+          </blockquote>
+          <figcaption>Group note, school year 2025–2026</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== Closing call to action ===== -->
+    <section class="section section--ink" aria-labelledby="cta-title">
+      <div class="wrap cta-band">
+        <div class="reveal">
+          <p class="eyebrow" style="color:#E4B9A9">Next</p>
+          <h2 id="cta-title">Get to know the <em>three</em> of us.</h2>
+          <p>
+            Read our profiles, look through the gallery, or send the group a message. We are still
+            learning, and we answer everything.
+          </p>
+        </div>
+        <div class="cta-band__actions reveal">
+          <a class="btn btn--light" href="members.html">
+            Meet the members
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+          </a>
+          <!-- EDIT: group email address (also update the footer and contact page) -->
+          <a class="cta-band__mail" href="mailto:jeonandfriends@gmail.com">jeonandfriends@gmail.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer (same on every page) ===== -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="brand" href="index.html">
+            <span class="brand__mark" aria-hidden="true">J</span>
+            <span class="brand__text"><span class="brand__name">Jeon and Friends</span></span>
+          </a>
+          <p class="footer__blurb">
+            A group portfolio by three Grade 12 GAS students at Matacon National High
+            School — Mark Jeon Trinidad, Rose Ann Locquiao and Carlo E. Bibar — made for the
+            Empowerment Technology activity.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="footer__heading">Explore</h2>
+          <ul class="footer__list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="members.html">Members</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer__heading">Elsewhere</h2>
+          <ul class="footer__list">
+            <li><a href="mailto:jeonandfriends@gmail.com">jeonandfriends@gmail.com</a></li>
+            <li><a href="https://www.facebook.com/rose.ann.p.locquiao" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://www.instagram.com/its_jeon24" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.tiktok.com/@shiro.2t" target="_blank" rel="noopener">TikTok</a></li>
+            <li><a href="contact.html">Say hello</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© <span data-year>2026</span> Jeon and Friends — a group portfolio</span>
+        <span>Hand-built with HTML, CSS &amp; JavaScript</span>
+        <a href="#main">
+          Back to top
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
